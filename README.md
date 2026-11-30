@@ -4,15 +4,6 @@ A full-stack task manager with user authentication, per-user authorization, task
 
 **No dependencies and no `npm install`.** It needs only Node.js 22.5 or newer (it uses Node's built-in `node:sqlite`, `http`, and `crypto`).
 
-## Run it
-
-```bash
-npm start
-# open http://localhost:3000
-```
-
-Set `PORT` or `DB_FILE` as environment variables to change the port or the database location. Run `npm test` for the end-to-end test suite (24 checks, uses a temporary database).
-
 ## Features (mapped to the task requirements)
 
 | Requirement | Implementation |
@@ -38,17 +29,6 @@ All routes except signup and login need the header `Authorization: Bearer <token
 | POST | `/api/tasks` | Create a task |
 | GET/PUT/DELETE | `/api/tasks/:id` | Read, update (partial updates OK) or delete |
 
-WebSocket: `ws://host/ws?token=<token>` pushes `task_created`, `task_updated` and `task_deleted` events for your own tasks only.
+ TASK MANAGER WEBSITE
 
-## Project structure
-
-```
-server.js        HTTP server, REST API, auth, WebSocket, SQLite
-public/          index.html, style.css, app.js (frontend)
-test.js          End-to-end tests
-data.db          Created on first run
-```
-
-## Deploying
-
-Any host that runs Node 22.5+ and keeps a writable disk works (Render, Railway, Fly.io, a VPS). Put it behind HTTPS in production. The client automatically switches to `wss://` when served over HTTPS.
+🌐 Live Website: # Task Manager Website https://task-manager-l0wz.onrender.com
