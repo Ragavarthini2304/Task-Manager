@@ -6,19 +6,6 @@ TaskFlow is an enhanced, responsive task manager built on the original project a
 - Node.js 22.5 or newer (Node 24 LTS/current is suitable)
 - npm (bundled with Node)
 
-## Run locally
-```bash
-npm install
-npm run dev
-```
-Open `http://localhost:3000`. The SQLite database `data.db` is created automatically. No XAMPP or MySQL is required.
-
-For production:
-```bash
-npm start
-```
-Set `PORT` and `DB_FILE` environment variables as required. Use a persistent disk for SQLite and serve the app behind HTTPS. Set `NODE_ENV=production` in production.
-
 ## Features
 ### Accounts and security
 - Signup, login and logout
@@ -75,9 +62,3 @@ public/script.js   Frontend logic
  test.js           Existing end-to-end regression suite
  data.db           Created automatically at first run
 ```
-
-## Tests
-```bash
-npm test
-```
-The included regression tests cover static files, signup/login, authorization, CRUD and WebSocket isolation. Additional manual checks are recommended for calendar, categories, subtasks, profile, reset flow, reminders and exports.
